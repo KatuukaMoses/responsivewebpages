@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Home — Katuuka Moses</title>
+
+  <!-- Bootstrap 5 CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="sticky-top">
+    <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm">
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="index.html">Katuuka Moses</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false"
+                aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+            <li class="nav-item"><a class="nav-link" href="projects.html">Projects</a></li>
+            <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero d-flex align-items-center">
+      <div class="container text-center text-md-start">
+        <div class="row align-items-center">
+          <div class="col-md-6">
+            <h1 class="display-5 fw-bold">Hi, I'm <span class="text-primary">Katuuka Moses</span></h1>
+            <p class="lead">A web developer specializing in responsive front-end design and modern interfaces.</p>
+            <a class="btn btn-primary me-2" href="projects.html">See Projects</a>
+            <a class="btn btn-outline-secondary" href="about.html">About Me</a>
+          </div>
+
+          <div class="col-md-6 text-center d-none d-md-block">
+            
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills (Flexbox example) -->
+    <section class="container py-5">
+      <h2 class="h4 mb-3">Skills</h2>
+      <div class="skills d-flex flex-wrap gap-3">
+        <span class="badge bg-light text-dark p-3">HTML5</span>
+        <span class="badge bg-light text-dark p-3">CSS3</span>
+        <span class="badge bg-light text-dark p-3">Bootstrap</span>
+        <span class="badge bg-light text-dark p-3">JavaScript</span>
+        <span class="badge bg-light text-dark p-3">React (optional)</span>
+      </div>
+    </section>
+
+    <!-- Featured Project (Bootstrap card) -->
+    <section class="container pb-5">
+      <h2 class="h4 mb-3">Featured Project</h2>
+      <div class="card mb-3">
+        <div class="row g-0">
+          <div class="col-md-4">
+            <img src="assets/project1.png" class="img-fluid rounded-start" alt="Featured project screenshot">
+          </div>
+          <div class="col-md-8">
+            <div class="card-body">
+              <h5 class="card-title">Website design for a NGO</h5>
+              <p class="card-text">This website that i designed was used for helping farmers in rural areas learn improved farming skills</p>
+              <a href="projects.html" class="btn btn-outline-primary">View Projects</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Embedded Video -->
+    <section class="container pb-5">
+      <h2 class="h4 mb-3">Video of the process</h2>
+      <div class="ratio ratio-16x9">
+        <!-- Example YouTube embed; replace the src with your video -->
+        <iframe src="https://www.youtube.com/watch?v=Q3ixb1w-QaY&list=LL&index=7&pp=gAQBiAQB8AUB2AaRBdIHCQkVCgGHKiGM7w%3D%3D" title="Video of working" allowfullscreen></iframe>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-light py-4 mt-auto">
+    <div class="container text-center">
+      <p class="mb-1">© <span id="year"></span> Katuuka Moses— Built with HTML, CSS & Bootstrap</p>
+      <a href="assets/resume.pdf" class="btn btn-sm btn-outline-secondary" download>Download Resume</a>
+    </div>
+  </footer>
+
+  <!-- Scroll to top button (bonus) -->
+  <button id="scrollTopBtn" class="btn btn-primary rounded-circle shadow" title="Scroll to top">↑</button>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
